@@ -1,0 +1,7 @@
+flask>=3
+supabase>=2.10
+httpx
+pypdf
+python-docx
+python-dotenv
+gunicorn>=23

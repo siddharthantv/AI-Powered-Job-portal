@@ -1,0 +1,20 @@
+services:
+  api:
+    build: ./backend
+    environment:
+      SUPABASE_URL: ${SUPABASE_URL:?set in .env}
+      SUPABASE_SECRET_KEY: ${SUPABASE_SECRET_KEY:?set in .env}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:?set in .env}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openrouter/auto}
+    restart: unless-stopped
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_SUPABASE_URL: ${SUPABASE_URL}
+        VITE_SUPABASE_KEY: ${SUPABASE_PUBLISHABLE_KEY:?set in .env}
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - api
+    restart: unless-stopped

@@ -1,0 +1,4 @@
+:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:46rem;margin:auto;padding:1rem}
+nav{display:flex;gap:1rem;border-bottom:3px solid #15803d;padding-bottom:.5rem}
+input,textarea{display:block;box-sizing:border-box;width:100%;font:inherit;padding:.5rem;margin:.25rem 0 .75rem}
+button{font:inherit;padding:.4rem .9rem}pre,.pre{white-space:pre-wrap}article{border-bottom:1px solid #8886;padding:.5rem 0}
