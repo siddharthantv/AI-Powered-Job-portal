@@ -1,6 +1,9 @@
 # Yogyata
 
+Yogyata is an AI powered job portal.
+it 
 ## Setup
+
 1. Supabase: create a project, run `supabase/schema.sql` in the SQL editor. For local testing, turn off "Confirm email" in Auth settings.
 2. API:
    ```bash
@@ -20,9 +23,26 @@
 The secret key belongs only in `backend/.env`.
 
 ## Docker
+
 After Supabase step 1:
+
 ```bash
 cp .env.example .env   # fill in
 docker compose up --build -d
 ```
+
 Open http://localhost:8080. Logs: `docker compose logs -f`. Stop: `docker compose down`.
+
+---
+
+- [ ] Main task & TODO
+  - [x] Backend & AI integration (Siddharthan)
+  - [ ] Frontend Improvement (Faisal)
+  - [ ] Technical writing and the documentation (Mirdhula)
+
+---
+
+> [!NOTE]
+> This project is developed by us to satisfy the college project assignment given during the semester holidays.
+
+---
